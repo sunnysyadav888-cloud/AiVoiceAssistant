@@ -5,3 +5,4 @@ SpeechRecognition
 gTTS
 python-dotenv
 edge-tts
+streamlit-mic-recorder
